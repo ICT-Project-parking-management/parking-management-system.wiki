@@ -6,8 +6,6 @@
 - [x] main.ejs 최하단 필요없는 js script 삭제
 - [x] 사용자 주차 구역 조회 반환값 렌더링
 ---
-- [ ] 서비스 구성도 작성
-
 - [ ] 람다 요청 로직 처리 - *세린*
     - [ ] 요청 validation check
     - [ ] credit에 따라 dynamo 저장 또는 2차 검증 수행)
