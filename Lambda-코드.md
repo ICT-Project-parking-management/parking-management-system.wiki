@@ -1,6 +1,38 @@
 ```
 import boto3
 import requests
+import json
+from utils import getCreatedTime, makeSendFormat
+
+ACCESS_KEY = 'AKIA2URR6WTXMZX7J7G5'
+SECRET_KEY = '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'
+BUCKET_NAME = 'parking-management-s3'
+URI = 'https://parking-management-s3.s3.ap-northeast-2.amazonaws.com'
+
+s3 = boto3.resource(
+    's3',
+    aws_access_key_id=ACCESS_KEY,
+    aws_secret_access_key=SECRET_KEY
+)
+
+bucket = s3.Bucket(BUCKET_NAME)
+
+def lambda_handler(event, context):
+    # JSON validation
+    jsonFile = bucket.objects.filter(Prefix = "carData/")
+    latestJsonFileName = [obj.key for obj in sorted(jsonFile, key=lambda x: x.last_modified, reverse=True)][0]
+    
+    #Request
+    data = {"filename": latestJsonFileName}
+    return data
+    print('send data >>', data)
+    res = requests.post('http://3.37.43.115:5000/verifiations', json = data)
+        
+```
+
+```
+import boto3
+import requests
 
 ACCESS_KEY = {IAM Access Key}
 SECRET_KEY = {IAM Secret Key}
