@@ -51,18 +51,21 @@ date : 21.09.15.
 ### 테스트
 #### 1. S3 업로드(실제는 Jetson에서 진행, 현재는 수동 업로드)
 
-![1](https://user-images.githubusercontent.com/59307414/133415166-e10b09bf-8aee-49cb-a7b1-fdd77cff3b48.gif)
+<img src="https://user-images.githubusercontent.com/59307414/133415166-e10b09bf-8aee-49cb-a7b1-fdd77cff3b48.gif"
+width="130%">
 
 #### 2. 람다 요청 확인
 
-![2](https://user-images.githubusercontent.com/59307414/133415176-188a13b8-c39d-4bed-bfad-099aa30c389d.gif)
+<img src="https://user-images.githubusercontent.com/59307414/133415176-188a13b8-c39d-4bed-bfad-099aa30c389d.gif"
+width="130%">
 
 - [x] 새롭게 업로드된 데이터 `test.json'에 대해서 람다에서 플라스크로 전송
 
 #### 3. DynamoDB 확인
 - 정상적으로 플라스크-노드가 연동됐다면 2차 검증 진행된 데이터가 DynamoDB에서 저장 (차량 번호 12가3456 -> 08머0240로 변경되어서 저장)
 
-![3](https://user-images.githubusercontent.com/59307414/133415178-614ef03e-5ab9-48e8-b8da-bd27789f284a.gif)
+<img src="https://user-images.githubusercontent.com/59307414/133415178-614ef03e-5ab9-48e8-b8da-bd27789f284a.gif"
+width="130%">
 
 - [x] 플라스크에서 'test.json'을 잘 읽어와서 2차 검증 진행
 - [x] 2차 검증이 된 데이터를 노드로 전송
@@ -70,6 +73,7 @@ date : 21.09.15.
 
 #### 4. RDS 확인 (부정주차 리스트 정상 저장 여부 확인)
 
-![4](https://user-images.githubusercontent.com/59307414/133415181-e700149d-04cb-448e-8776-08fd8e68b6be.gif)
+<img src="https://user-images.githubusercontent.com/59307414/133415181-e700149d-04cb-448e-8776-08fd8e68b6be.gif"
+width="130%">
 
 - [x] 해당 정보를 확인 후 부정주차가 확인된 경우 부정주차 리스트에 추가
