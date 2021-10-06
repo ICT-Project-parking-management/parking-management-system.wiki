@@ -11,6 +11,7 @@
 ## 데이터마이닝
 - [210923멘티질문-멘토답변](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%A7%88%EC%9D%B4%EB%8B%9D-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9(~210923))
 - [데이터 포맷](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A7%88%EC%9D%B4%EB%8B%9D-%EC%96%91%EC%8B%9D)
+- [쿼리](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A7%88%EC%9D%B4%EB%8B%9D---%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9C%84%ED%95%9C-%EC%B6%94%EC%B6%9C-%EC%BF%BC%EB%A6%AC)
 
 ## 참고
 - [branch 작업](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/branch)
