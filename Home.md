@@ -19,3 +19,6 @@
 - [Lambda 코드](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/Lambda-%EC%BD%94%EB%93%9C)
 - [Lambda-Flask-Node 연동](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/lamda-flask-node)
 - [데이터 포맷](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%8F%AC%EB%A7%B7)
+
+## Etc.
+- [한국정보처리학회 ICT멘토링](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/%ED%95%9C%EA%B5%AD%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%ED%95%99%ED%9A%8C-ICT%EB%A9%98%ED%86%A0%EB%A7%81-%EB%B6%80%EB%AC%B8)
