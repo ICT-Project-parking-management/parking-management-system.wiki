@@ -7,6 +7,7 @@
 - [210909](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/For-210909)
 - [210930](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/210930-%EC%A7%84%ED%96%89-%EA%B3%84%ED%9A%8D)
 - [211005](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/211005)
+- [211013](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/211013)
 
 ## 데이터마이닝
 - [210923멘티질문-멘토답변](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%A7%88%EC%9D%B4%EB%8B%9D-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9(~210923))
