@@ -21,6 +21,7 @@
 - [Lambda 코드](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/Lambda-%EC%BD%94%EB%93%9C)
 - [Lambda-Flask-Node 연동](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/lamda-flask-node)
 - [데이터 포맷](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%8F%AC%EB%A7%B7)
+- [EC2-NodeMailer-Issue](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/Node-Mailer-EC2-%EC%97%B0%EA%B2%B0-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95)
 - [정리](https://github.com/ICT-Project-parking-management/parking-management-system/wiki/%EC%A0%95%EB%A6%AC)
 
 ## Etc.
